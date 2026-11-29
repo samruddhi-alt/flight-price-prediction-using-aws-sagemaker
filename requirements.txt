@@ -1,0 +1,11 @@
+streamlit
+boto3
+pandas
+numpy
+scikit-learn
+xgboost
+pyyaml
+python-dotenv
+joblib
+pytest
+flake8
